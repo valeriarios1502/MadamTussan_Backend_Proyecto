@@ -22,7 +22,12 @@ El diseño es **multi-tenant**: `tenant_id` es la clave de partición en las tab
 
 ## Diagrama Arquitectura Solución 
 
+<div align="center">
+ 
 <img width="552" height="897" alt="Madam Tussan" src="https://github.com/user-attachments/assets/1391051b-f65a-4e8c-a9b0-48ff940d0173" />
+ 
+</div>
+
 
 | Componente | Rol |
 |---|---|
